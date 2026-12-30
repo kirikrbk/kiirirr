@@ -1,0 +1,12 @@
+{
+  "toggle_key": "RSHIFT",
+  "poll_hz": 60,
+  "adb_port": 5555,
+  "esp": { "skeleton": true, "boxes": true, "hp": true, "distance": true },
+  "aimbot": { "fov": 3.0, "smooth": 0.35, "trigger_delay_ms": 20 },
+  "stands": {
+    "static": { "distances": [10,20,30,40,50], "respawn_s": 1.5 },
+    "dynamic": { "speed_ms": [2,4], "respawn_s": 0.8 },
+    "frag_limit": 50, "time_limit_min": 10
+  }
+}
